@@ -1,19 +1,35 @@
-# Ansh ♤
+<img align="right" src="./assets/ace-rounded.png" width="88" alt="Ace" />
 
-I build audio apps for Android and experiment with voice and gesture controls.
+# Hi, I’m Ansh ♤
 
-### [Neon Song](https://github.com/ansh2222949/Neon-song)
+**Android** &nbsp;·&nbsp; Audio &nbsp;·&nbsp; Local AI
 
-A music player with synced lyrics, built with Kotlin, Jetpack Compose, C++ and Rust.
+### <img src="./assets/icon-brain.svg" width="20" alt="" /> &nbsp; About me
 
-**Random DJ** can mix tracks mid-song when the beats line up. **Mix Studio** picks songs based on what you replay and skip.
+I go by **Ace** online. I’m a developer who builds music apps for Android. I also experiment with voice assistants that run locally and computer vision tools that follow hand gestures.
 
-[Download v5.0.3](https://github.com/ansh2222949/Neon-song/releases/tag/v5.0.3)
+I like getting the little details right, from the way a mini-player follows your thumb to the beat where one track fades into the next.
 
-### More projects
+### <img src="./assets/icon-stats.svg" width="20" alt="" /> &nbsp; What I’m building
 
-- [**Aether Browser**](https://github.com/ansh2222949/aether-browser) — A desktop browser with speech and translation tools.
-- [**NeonAI**](https://github.com/ansh2222949/NeonAI) — A Python voice assistant that runs locally.
-- [**AI Mouse**](https://github.com/ansh2222949/ai-mouse) — A webcam tracks hand gestures to move the cursor.
+**[Neon Song](https://github.com/ansh2222949/Neon-song)** is my main Android project. It pairs synced lyrics and a custom audio engine with a player that picks up colours from the album cover.
 
-[All repositories](https://github.com/ansh2222949?tab=repositories)
+**Random DJ** mixes tracks when their beats line up. **Mix Studio** learns from the songs you replay and skip to balance old favourites with new music.
+
+[Download v5.0.3](https://github.com/ansh2222949/Neon-song/releases/tag/v5.0.3) &nbsp;·&nbsp; [See the player](https://github.com/ansh2222949/Neon-song#screenshots)
+
+### <img src="./assets/icon-scroll.svg" width="20" alt="" /> &nbsp; Other projects
+
+| Project | What it does |
+| --- | --- |
+| [**Aether Browser**](https://github.com/ansh2222949/aether-browser) | Brings speech and translation tools into a desktop browser. |
+| [**NeonAI**](https://github.com/ansh2222949/NeonAI) | Runs a voice assistant locally with optional web search. |
+| [**AI Mouse**](https://github.com/ansh2222949/ai-mouse) | Turns hand gestures into cursor movements using a webcam. |
+
+### <img src="./assets/icon-gear.svg" width="20" alt="" /> &nbsp; Tools I use
+
+**Android & audio** &nbsp; `Kotlin` `Jetpack Compose` `Media3` `C++` `Rust`
+
+**AI & desktop** &nbsp; `Python` `Whisper` `Ollama` `OpenCV` `Electron`
+
+[Browse all repositories →](https://github.com/ansh2222949?tab=repositories)
